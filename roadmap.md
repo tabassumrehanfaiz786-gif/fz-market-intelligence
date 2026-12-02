@@ -8,6 +8,7 @@
 - [x] Verify desktop/mobile views and data-state labels.
 
 # Institutional expansion
+- [x] Add public direct links for Faizan Rehan's Durham Statement of Purpose and CV.
 - [ ] Foundation: complete navigation, dashboard, methodology, data states and profiles/sign-in.
 - [ ] Cloud architecture: protected profiles, roles, providers, observations, signals, alerts, cases and entitlements.
 - [ ] Connected demonstration workflow: ETF aggregation → spot/perpetual comparison → explainable signals → case reports and CSV/PDF exports.
